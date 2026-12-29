@@ -49,6 +49,7 @@ De hoofdtaak lukte zonder hulp. Dit zijn zijn opmerkingen.
 | T3 | De locatietekst vermeldt De Krook. De kaart toont een speld aan de Kouter. De externe link gebruikt dezelfde coördinaten. | De gebruiker kan op de verkeerde plaats uitkomen. | Welke ingang het team precies wil aangeven. Zie [D5b](decisions/integration.md). |
 | T4 | De drie fasepagina’s hebben elk een eigen hoofdtitel, maar dezelfde tabtitel ‘Marge’. | Meerdere geopende fases zijn moeilijk te onderscheiden. | Of gebruikers meerdere fases tegelijk openen. |
 | T5 | Op 22 december was de tekst van ‘Bewaargeluid’ onderaan de live startpagina wit op wit, zowel vóór als na een klik. Bij aanwijzen bleef de tekst wit op een bijna witte achtergrond. | De gebruiker kan de functie en de stand niet aflezen. | Hoe vaak gebruikers deze instelling zoeken. |
+| T7 | Op 29 december 2026 op de live site bij 390 px bleef na Studiemethodes → Menu → Plannen het menu over de nieuwe paginatitel staan. Escape sloot het niet. | Een student kan de titel maar gedeeltelijk lezen. | Vastgesteld in een browservenster, zonder deelnemer. |
 
 ### Technische controle van 29 december 2026
 
@@ -76,6 +77,7 @@ Op **19 december 2026** controleerde Codex de gepubliceerde [versie 702c2f5](htt
 | T3 | Opgelost door Anna in [#10](https://github.com/CasperBekaert/marge-team9/pull/10). De kaart en de externe link gebruiken één punt bij het gebouw, en de tekst noemt de hoofdingang. | Op 23 december 2026 op de live site een bibliotheekafspraak bevestigd en de kaart geladen: de speld staat bij De Krook, vlak bij Zuid, en niet meer aan de Kouter. Gecontroleerd op ongeveer 780 px breed; 390 px niet apart herhaald. |
 | T4 | Opgelost in PR #2 (29 december 2026): elke fase heeft een eigen tabtitel, bv. "Plannen · Marge". | Gecontroleerd met een browsertest per fase en op de live site. |
 | T5 | De knop krijgt de donkere tekstkleur van de site. | Nog te testen op de live site. Ga met Tab naar de knop, wissel met Spatie en controleer tekst en focus in beide standen, ook bij aanwijzen. |
+| T7 | Het mobiele menu sluit bij navigatie, bij klikken of focus buiten het menu en met Escape. Escape brengt de focus terug naar Menu. | Na publicatie opnieuw testen op 390 px. Open op /methodes het menu, kies Plannen en controleer de titel. Open opnieuw, ga met Tab naar de eerste link en druk Escape. Controleer op 1100 px de gewone navigatie. |
 
 Ook gecontroleerd op 19 december: [#4](https://github.com/CasperBekaert/marge-team9/pull/4) geeft bij een leeg zoekresultaat een uitweg. Met ‘xyzxyz’ binnen Examens verdwenen de resultaten. Met behoud van die fase verschenen weer zeven methodes. Na [#5](https://github.com/CasperBekaert/marge-team9/pull/5) gaf `/clinics` een 404.
 
