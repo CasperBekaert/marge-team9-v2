@@ -4,6 +4,24 @@ import config from '@/payload.config'
 import { PageIntro } from '@/components/marge/Shell'
 import { MethodList } from '@/components/marge/MethodList'
 export const dynamic = 'force-dynamic'
+
+// Each phase gets its own tab title, so a user with several phases open in tabs can tell them apart
+// (finding T4 in docs/test-report.md). The layout adds " · Marge" after it.
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const payload = await getPayload({ config })
+  const phase = (
+    await payload.find({
+      collection: 'studyPhases',
+      where: { slug: { equals: slug } },
+      limit: 1,
+      depth: 0,
+      overrideAccess: false,
+    })
+  ).docs[0]
+  return { title: phase?.name || 'Fase niet gevonden' }
+}
+
 export default async function Phase({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const payload = await getPayload({ config })
