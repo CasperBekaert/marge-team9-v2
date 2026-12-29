@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { MobileMenu } from './MobileMenu'
 import { SoundSettings } from './Audio'
 export const nav = [
   ['/planning', 'Plannen'],
@@ -22,17 +23,7 @@ export function Header() {
       <Link className="button small" href="/afspraak">
         Plan een gesprek
       </Link>
-      <details className="mobile-menu">
-        <summary>Menu</summary>
-        <nav aria-label="Mobiel menu">
-          {nav.map(([href, label]) => (
-            <Link key={href} href={href}>
-              {label}
-            </Link>
-          ))}
-          <Link href="/project">Over Marge</Link>
-        </nav>
-      </details>
+      <MobileMenu links={nav} />
     </header>
   )
 }
