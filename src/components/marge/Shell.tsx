@@ -57,7 +57,7 @@ export function Footer() {
         <nav aria-label="Voettekst">
           <Link href="/project">Over het project</Link>
           <Link href="/privacy">Privacy</Link>
-          <a href="https://github.com/CasperBekaert/marge-team9">Broncode</a>
+          <a href="https://github.com/CasperBekaert/marge-team9-v2">Broncode</a>
         </nav>
       </div>
       <SoundSettings />

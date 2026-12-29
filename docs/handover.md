@@ -1,16 +1,18 @@
 # D7 · Overdracht van Marge
 
-Written by: Casper, technisch bijgewerkt met Codex (AI) op 19 december 2026.
+Written by: Casper, technisch bijgewerkt met Codex (AI) op 29 december 2026.
 
-[Website](https://marge-team9.vercel.app/) · [Beheer](https://marge-team9.vercel.app/admin) · [Code](https://github.com/CasperBekaert/marge-team9) · [Technische controle](test-report.md)
+[Website](https://marge-team9.vercel.app/) · [Beheer](https://marge-team9.vercel.app/admin) · [Code](https://github.com/CasperBekaert/marge-team9-v2) · [Technische controle](test-report.md)
 
 ## Who owns what
+
+Op 29 december 2026 hebben we deze repository met **Use this template** gemaakt vanuit de [cursusstarter](https://github.com/buildingbetterwebsites/campuscycle-starter). Bij de vorige repository ontbrak de templatekoppeling op GitHub. We hebben de volledige commitgeschiedenis overgezet. [Pull requests #1 tot en met #9 met hun AI-notities](https://github.com/CasperBekaert/marge-team9/pulls?q=is%3Apr) en de latere pull requests #10 en #11 blijven in de vorige repository.
 
 Marge is een studieproject van Team 9. Gebruik verzonnen gegevens. De rollen hieronder volgen [D0](team-agreement.md). Een rol in het team geeft op zichzelf geen account bij een dienst.
 
 | Dienst | Inhoud | Beherend account of project |
 |---|---|---|
-| GitHub | Broncode, documentatie, pull requests en CI | `CasperBekaert/marge-team9`. Casper is eigenaar en Gilles heeft schrijfrechten. |
+| GitHub | Broncode, documentatie, pull requests en CI | `CasperBekaert/marge-team9-v2`. Casper Bekaert is eigenaar. Gilles, Anna en de docent zijn uitgenodigd als medewerkers. |
 | Vercel | Publicatie, domein, instellingen en Web Analytics | `casperbekaerts-projects/marge-team9`, beheerd door Casper |
 | Neon | Postgres met studiemethodes, fases, afspraken en CMS-accounts | Door Casper gekoppeld aan het Vercel-project. Controleer het afzonderlijke Neon-account bij een overdracht. |
 | Vercel Blob | Opslag voor CMS-media. De uitlegvideo staat in Git onder `public/video`. | Gekoppeld aan Caspers Vercel-project. Controleer de toegang bij overdracht. |
@@ -18,7 +20,7 @@ Marge is een studieproject van Team 9. Gebruik verzonnen gegevens. De rollen hie
 | Responsibility | Verantwoordelijke rol | Wie heeft toegang? | Laatste controle |
 |---|---|---|---|
 | Content | Informational task | Een Payload-redacteur voor methodes en fases. Voor vaste pagina’s een GitHub-medewerker. | 19 december 2026, samenvatting lokaal via het beheerscherm aangepast en hersteld. Een live wijziging is nog niet getest. |
-| Access | Releases and repository | De eigenaar beheert GitHub en Vercel. Een bestaande CMS-redacteur maakt redacteuren aan. | 19 december 2026, GitHub en controles-app gecontroleerd. De uitnodigingen voor Anna en de docent stonden nog open. |
+| Access | Releases and repository | De eigenaar beheert GitHub en Vercel. Een bestaande CMS-redacteur maakt redacteuren aan. | 29 december 2026, de cursusapp en Vercel hebben toegang tot de nieuwe repository. Controleer in GitHub wie de uitnodiging al heeft aanvaard. |
 | Updates | Releases and repository | GitHub-medewerkers werken via pull requests. Alleen de rol Content model and data maakt migraties. | 19 december 2026, versies, bouwproces en pakketmeldingen gecontroleerd. De updates zelf staan open. |
 | Monitoring | Research and testing | Iedereen kan de publieke taken testen. De Vercel-beheerder leest statistieken en de redacteur controleert afspraakstatussen. | 19 december 2026, taken, technische teamroute en dashboard gecontroleerd. |
 | Backup and restore | Content model and data | De beheerder van Neon herstelt de database. De Vercel-beheerder controleert afzonderlijk de mediabestanden. | 19 december 2026, lokale kopie naar aparte database hersteld. Voor herstel van Neon en Blob ontbreekt bewijs. |
@@ -57,6 +59,6 @@ Dit zijn voorgestelde controlemomenten voor de beheerder.
 
 ### Cursuscontrole
 
-De technische route op de site controleert het model en een afspraak met de teamcode. De afzonderlijke cursuskaart beoordeelt ook de GitHub-herkomst. De [officiële startercommit](https://github.com/buildingbetterwebsites/campuscycle-starter/tree/course-2026-autumn) staat [in de geschiedenis van Marge](https://github.com/CasperBekaert/marge-team9/compare/939f46b97a7086b3d336c23b6bda7ab87c2e7ff2...main). GitHub toont geen koppeling met een template. De officiële herkenning staat nog open.
+De technische route op de site controleert het model en een afspraak met de teamcode. De afzonderlijke cursuskaart beoordeelt ook de GitHub-herkomst. De [officiële startercommit](https://github.com/buildingbetterwebsites/campuscycle-starter/tree/course-2026-autumn) staat [in de geschiedenis van Marge](https://github.com/CasperBekaert/marge-team9/compare/939f46b97a7086b3d336c23b6bda7ab87c2e7ff2...main). GitHub vermeldt nu `buildingbetterwebsites/campuscycle-starter` als `template_repository.full_name`. Controleer bij elke indiening de herkomst en de geregistreerde commit op de cursuskaart.
 
 Op 19 december waren de vier teamkaarten nog niet ingediend. Team 9 evalueert Team 21. Team 6 evalueert Team 9. De [teamkaart](https://betterwebsitesv2.vercel.app/learn/me/team?course=building-better-websites-ugent) vermeldt voor de finale zondag 17 januari 2027 om 23.59 uur. Leg bij de uiteindelijke indiening vast welke productiecommit de kaart registreert.
