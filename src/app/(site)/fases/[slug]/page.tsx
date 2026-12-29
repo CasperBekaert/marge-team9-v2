@@ -6,7 +6,7 @@ import { MethodList } from '@/components/marge/MethodList'
 export const dynamic = 'force-dynamic'
 
 // Each phase gets its own tab title, so a user with several phases open in tabs can tell them apart
-// (finding T4 in docs/test-report.md). The layout adds " · Marge" after it.
+// (finding T4 in docs/test-report.md). The layout adds the site name after it.
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const payload = await getPayload({ config })
