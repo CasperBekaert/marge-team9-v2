@@ -1,6 +1,6 @@
 # D6 · Testverslag en testscript
 
-Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op 19 december 2026
+Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op 29 december 2026
 
 **Stand.** Op 3 december 2026 bevroeg Gilles een eerste gebruiker (ronde 1). Op 19 december 2026 voerde een tweede persoon de hoofdtaak zelf en zonder hulp uit (ronde 2). Na de wijzigingen voerde Codex technische hertests uit. Op 21 december 2026 hertestte een nieuwe deelnemer buiten het team de vernieuwde site (ronde 3). De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
 
@@ -50,7 +50,17 @@ De hoofdtaak lukte zonder hulp. Dit zijn zijn opmerkingen.
 | T4 | De drie fasepagina’s hebben elk een eigen hoofdtitel, maar dezelfde tabtitel ‘Marge’. | Meerdere geopende fases zijn moeilijk te onderscheiden. | Of gebruikers meerdere fases tegelijk openen. |
 | T5 | Op 22 december was de tekst van ‘Bewaargeluid’ onderaan de live startpagina wit op wit, zowel vóór als na een klik. Bij aanwijzen bleef de tekst wit op een bijna witte achtergrond. | De gebruiker kan de functie en de stand niet aflezen. | Hoe vaak gebruikers deze instelling zoeken. |
 
+### Technische controle van 29 december 2026
+
+**T6 · Broncode (R12).** Na de overdracht verwezen de footer en de projectpagina nog naar de vorige repository. Wie via de site de code wilde controleren, kwam daardoor bij de oude versie terecht. Codex stelde dit vast op de live startpagina en in de code van de projectpagina.
+
 ## What we changed, and the retest
+
+| Bevinding | Besluit en wijziging | Resultaat en beperking |
+|---|---|---|
+| T6 | [#1](https://github.com/CasperBekaert/marge-team9-v2/pull/1) in de nieuwe repository corrigeerde de twee broncodelinks. | Codex controleerde in Chrome op 390 en 1100 px de startpagina en de projectpagina. Beide links wijzen naar de nieuwe repository. De teamcode bleef zichtbaar en er was geen horizontale overloop. |
+
+Op 29 december volgde Codex de link **Broncode** vanuit de preview naar GitHub. Na publicatie van `1146e0a` controleerde Codex de footer ook op de live site op `/`, `/project`, `/methodes` en `/afspraak`. Dit was een technische hertest. De bevindingen uit de gebruikersrondes hieronder verwijzen naar de oorspronkelijke pull requests in de vorige repository.
 
 Op **19 december 2026** controleerde Codex de gepubliceerde [versie 702c2f5](https://github.com/CasperBekaert/marge-team9/commit/702c2f5af35531d3f562b5057a20fbe560c6eedf). De feedback uit de eerste twee rondes gaf aanleiding tot de aanpassingen aan het rooster, de uitleg en de planners. De resultaten hieronder zijn technische observaties.
 
