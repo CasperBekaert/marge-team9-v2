@@ -1,5 +1,7 @@
 # Marge · Team 9
 
+Op 29 december 2026 hebben we deze repository met **Use this template** gemaakt vanuit de [cursusstarter](https://github.com/buildingbetterwebsites/campuscycle-starter). Bij de vorige repository ontbrak de templatekoppeling op GitHub. We hebben de volledige commitgeschiedenis overgezet. [Pull requests #1 tot en met #9 met hun AI-notities](https://github.com/CasperBekaert/marge-team9/pulls?q=is%3Apr) en de latere pull requests #10 en #11 blijven in de vorige repository.
+
 [Marge openen](https://marge-team9.vercel.app/) · [Studiemethodes](https://marge-team9.vercel.app/methodes) · [Weekplanner](https://marge-team9.vercel.app/planning#weekplanner) · [Mentorgesprek](https://marge-team9.vercel.app/afspraak)
 
 Marge is een Nederlandstalig werkboek voor eerstejaarsstudenten. Het bouwt voort op het prototype van Ziel over coaching en diversiteit en op de Next.js- en Payload-starter van de cursus. Dit is een studieproject. Gebruik uitsluitend verzonnen gegevens.

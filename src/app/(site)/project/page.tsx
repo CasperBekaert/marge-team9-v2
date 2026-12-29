@@ -59,7 +59,7 @@ export default function Project() {
           de website.
         </p>
         <p>
-          <a href="https://github.com/CasperBekaert/marge-team9">
+          <a href="https://github.com/CasperBekaert/marge-team9-v2">
             Bekijk de broncode en projectdocumenten
           </a>
           .
