@@ -34,7 +34,7 @@ Marge is een studieproject van Team 9. Gebruik verzonnen gegevens. De rollen hie
 
 1. **Pakketonderhoud.** Onderzoek eerst de meldingen over `cross-spawn` en `ws` in [D6](test-report.md). Werk de afhankelijkheden gericht bij op een branch, voer de volledige suite uit en vergelijk de audit met de vorige versie.
 2. **Afspraken.** Terugkomen op een tweede toestel lukte op 23 december 2026 (R5). Herhaal bij roosterwijzigingen de [toetsenbord- en verbindingsproef](test-report.md) van T1 en T2.
-3. **Toegang en continuïteit, R8.** Controleer de redactiewijziging met een live redacteursaccount. Test een herstelkopie in een aparte omgeving vóór afhankelijkheid van één beheerder een probleem wordt.
+3. **Toegang en continuïteit.** De redactiewijziging werkte op 29 december 2026 op de live site (R8). Test een herstelkopie in een aparte omgeving vóór afhankelijkheid van één beheerder een probleem wordt.
 4. **Beelden en import, B2.** Beide taken zijn op 21 december zonder hulp hertest (R14). Vraag bij een volgende test op welke plaats beeld hielp of ontbrak. Test de import met een echte, geanonimiseerde TimeEdit-export. Verbeter de tabtitels van de fases (T4) en het verouderde beeld in de video.
 
 Voor later gelden de grenzen uit [D1](brief.md). Automatische agendasynchronisatie, herinneringen, officiële registratie en reservaties vragen extra beheer en gegevens. Medische begeleiding valt buiten het project.
